@@ -1,0 +1,789 @@
+
+/* =====================================================
+   AQUA SERVICES — CLEAN COMMERCIAL DESIGN
+===================================================== */
+
+.aqua-service-page {
+  --navy: #172b36;
+  --blue: #20a9c4;
+  --cyan: #43c5df;
+  --paper: #f5f7f7;
+  --pale-blue: #e8f3f5;
+  --text: #25343b;
+  --muted: #697b83;
+  --line: #dce4e6;
+
+  width: 100%;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.aqua-service-page *,
+.aqua-service-page *::before,
+.aqua-service-page *::after {
+  box-sizing: border-box;
+}
+
+.aqua-service-page img {
+  display: block;
+  max-width: 100%;
+}
+
+.aqua-service-page h1,
+.aqua-service-page h2,
+.aqua-service-page h3,
+.aqua-service-page p {
+  margin-top: 0;
+}
+
+/* HERO */
+
+.aqua-detail-hero {
+  position: relative;
+  height: 410px;
+  overflow: hidden;
+  background: var(--navy);
+  color: white;
+}
+
+.aqua-detail-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.aqua-detail-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(9, 25, 34, .83) 0%,
+    rgba(9, 25, 34, .55) 42%,
+    rgba(9, 25, 34, .08) 100%
+  );
+}
+
+.aqua-detail-hero-content {
+  position: absolute;
+  left: max(7%, calc((100vw - 1320px) / 2));
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: 600px;
+}
+
+.aqua-detail-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: #80d9e9;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.aqua-detail-label i {
+  width: 25px;
+  height: 1px;
+  background: var(--cyan);
+}
+
+.aqua-detail-hero h1 {
+  margin: 0 0 12px;
+  color: white;
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.aqua-detail-hero-content > p {
+  margin: 0;
+  color: #e6eff1;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.aqua-detail-location {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 9px 13px;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 3px;
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* MAIN SERVICE AREA */
+
+.aqua-detail-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px 48px;
+  max-width: 1450px;
+  margin: auto;
+  padding: 52px 7%;
+}
+
+.aqua-detail-intro {
+  align-self: center;
+}
+
+.aqua-detail-section-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #148da8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.aqua-detail-heading h2,
+.aqua-detail-section-title h2,
+.aqua-detail-process h2,
+.aqua-detail-recommendations h2,
+.aqua-detail-faq h2 {
+  margin: 0 0 15px;
+  color: var(--navy);
+  font-size: clamp(25px, 2.6vw, 34px);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -.8px;
+}
+
+.aqua-detail-intro > p {
+  margin: 0;
+  color: #5c7079;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.aqua-detail-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 23px;
+  padding-top: 17px;
+  border-top: 1px solid var(--line);
+}
+
+.aqua-detail-facts div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.aqua-detail-facts span {
+  color: #75858c;
+  font-size: 10px;
+}
+
+.aqua-detail-facts strong {
+  color: var(--navy);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.aqua-detail-price {
+  min-width: 0;
+  align-self: center;
+}
+
+/* PRICING */
+
+.aqua-detail-price .service-pricing {
+  padding: 0;
+  background: transparent;
+}
+
+.aqua-detail-price .service-pricing-heading {
+  margin-bottom: 17px;
+}
+
+.aqua-detail-price .service-pricing-heading > span {
+  color: #148da8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.aqua-detail-price .service-pricing-heading h2 {
+  margin: 8px 0;
+  color: var(--navy);
+  font-size: 29px;
+  line-height: 1.1;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.aqua-detail-price .service-pricing-heading > p {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.aqua-detail-price .service-pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  border: 0;
+}
+
+.aqua-detail-price .service-pricing-item {
+  min-width: 0;
+  min-height: 145px;
+  padding: 14px;
+  border: 1px solid #dce5e7;
+  border-radius: 5px;
+  background: white;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.aqua-detail-price .service-pricing-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(23,43,54,.08);
+}
+
+.aqua-detail-price .service-pricing-icon {
+  height: 38px;
+  margin-bottom: 9px;
+  color: var(--blue);
+}
+
+.aqua-detail-price .service-pricing-icon svg {
+  width: 58px;
+  height: 36px;
+}
+
+.aqua-detail-price .service-pricing-category {
+  color: var(--navy);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.aqua-detail-price .service-pricing-item p {
+  min-height: 27px;
+  margin: 5px 0 10px;
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.aqua-detail-price .service-pricing-item strong {
+  display: block;
+  margin-top: 8px;
+  color: var(--navy);
+  font-size: 12px;
+}
+
+.aqua-detail-price .service-pricing-note {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+/* INCLUDES */
+
+.aqua-detail-includes {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: .75fr 1.25fr;
+  gap: 45px;
+  padding: 25px 28px;
+  border-radius: 6px;
+  background: var(--pale-blue);
+}
+
+.aqua-detail-includes .aqua-detail-heading h2 {
+  max-width: 340px;
+  font-size: 25px;
+}
+
+.aqua-detail-includes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 25px;
+}
+
+.aqua-detail-includes-grid > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #d2e2e5;
+}
+
+.aqua-detail-includes-grid span {
+  color: #168da7;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.aqua-detail-includes-grid p {
+  margin: 0;
+  color: #40555e;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* GALLERY */
+
+.aqua-detail-gallery {
+  padding: 45px 7%;
+  background: white;
+}
+
+.aqua-detail-section-title {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 25px;
+  max-width: 1450px;
+  margin: 0 auto 22px;
+}
+
+.aqua-detail-section-title h2 {
+  margin: 0;
+}
+
+.aqua-detail-section-title > p {
+  max-width: 330px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.aqua-detail-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  max-width: 1450px;
+  margin: auto;
+}
+
+.aqua-detail-gallery-grid figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.aqua-detail-gallery-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 5px;
+  background: var(--pale-blue);
+}
+
+.aqua-detail-gallery-grid figcaption {
+  padding-top: 9px;
+  color: #61747c;
+  font-size: 11px;
+}
+
+/* PROCESS AND RECOMMENDATIONS */
+
+.aqua-detail-more {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  padding: 48px 8%;
+  background: #edf3f3;
+}
+
+.aqua-detail-process article {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #d7e1e2;
+}
+
+.aqua-detail-process article > span {
+  color: #168da7;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.aqua-detail-process article h3 {
+  margin: 0 0 5px;
+  color: var(--navy);
+  font-size: 13px;
+}
+
+.aqua-detail-process article p {
+  margin: 0;
+  color: #61747c;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.aqua-detail-recommendation {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #d7e1e2;
+  color: #4e626b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.aqua-detail-recommendation span {
+  color: #168da7;
+  font-weight: 800;
+}
+
+.aqua-detail-benefits {
+  margin-top: 20px;
+  padding: 17px;
+  border-radius: 5px;
+  background: white;
+}
+
+.aqua-detail-benefits h3 {
+  margin: 0 0 10px;
+  color: var(--navy);
+  font-size: 13px;
+}
+
+.aqua-detail-benefits p {
+  margin: 7px 0;
+  color: #5b6d74;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* FAQ */
+
+.aqua-detail-faq {
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  gap: 45px;
+  padding: 45px 8%;
+  background: white;
+}
+
+.aqua-detail-faq-list {
+  border-top: 1px solid var(--line);
+}
+
+.aqua-detail-faq-list details {
+  border-bottom: 1px solid var(--line);
+}
+
+.aqua-detail-faq-list summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 0;
+  cursor: pointer;
+  list-style: none;
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.aqua-detail-faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.aqua-detail-faq-list summary span {
+  color: var(--blue);
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.aqua-detail-faq-list details p {
+  max-width: 650px;
+  margin: 0;
+  padding: 0 25px 15px 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .aqua-detail-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .aqua-detail-includes {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .aqua-detail-more,
+  .aqua-detail-faq {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .aqua-detail-hero {
+    height: 330px;
+  }
+
+  .aqua-detail-hero-content {
+    left: 7%;
+    right: 7%;
+  }
+
+  .aqua-detail-hero h1 {
+    font-size: 37px;
+  }
+
+  .aqua-detail-main,
+  .aqua-detail-gallery,
+  .aqua-detail-more,
+  .aqua-detail-faq {
+    padding: 30px 6%;
+  }
+
+  .aqua-detail-price .service-pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .aqua-detail-price .service-pricing-item {
+    display: grid;
+    grid-template-columns: 55px 1fr auto;
+    grid-template-rows: auto auto;
+    align-items: center;
+    min-height: 70px;
+    padding: 10px;
+  }
+
+  .aqua-detail-price .service-pricing-icon {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    margin: 0;
+  }
+
+  .aqua-detail-price .service-pricing-category {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .aqua-detail-price .service-pricing-item p {
+    grid-column: 2;
+    grid-row: 2;
+    min-height: 0;
+    margin: 3px 0 0;
+  }
+
+  .aqua-detail-price .service-pricing-item strong {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    margin: 0;
+    text-align: right;
+  }
+
+  .aqua-detail-includes {
+    padding: 20px;
+  }
+
+  .aqua-detail-includes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aqua-detail-section-title {
+    display: block;
+  }
+
+  .aqua-detail-section-title > p {
+    margin-top: 10px;
+  }
+
+  .aqua-detail-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aqua-detail-gallery-grid img {
+    height: 230px;
+  }
+}
+
+/* AQUA SERVICES — CINEMATIC SERVICE HERO */
+
+.aqua-detail-hero {
+  position: relative;
+  height: 390px;
+  overflow: hidden;
+  background: #101719;
+  color: #fff;
+}
+
+.aqua-detail-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.aqua-detail-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 12, 15, .94) 0%,
+    rgba(5, 12, 15, .78) 27%,
+    rgba(5, 12, 15, .24) 58%,
+    rgba(5, 12, 15, .03) 100%
+  );
+}
+
+.aqua-detail-hero-content {
+  position: absolute;
+  z-index: 2;
+  left: 5.5%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46%;
+  max-width: 650px;
+}
+
+.aqua-detail-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: white;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.aqua-detail-brand strong {
+  color: var(--service-accent);
+}
+
+.aqua-detail-brand span {
+  width: 35px;
+  height: 1px;
+  background: rgba(255,255,255,.8);
+}
+
+.aqua-detail-hero h1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(43px, 6vw, 82px);
+  font-style: italic;
+  font-weight: 900;
+  line-height: .91;
+  letter-spacing: -3px;
+  text-transform: uppercase;
+}
+
+.aqua-detail-hero h1 span,
+.aqua-detail-hero h1 strong {
+  display: block;
+  color: white;
+}
+
+.aqua-detail-hero h1 strong {
+  color: var(--service-accent);
+}
+
+.aqua-detail-hero-content > p {
+  max-width: 390px;
+  margin: 19px 0 0;
+  color: rgba(255,255,255,.88);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.aqua-detail-hero-number {
+  position: absolute;
+  right: 4%;
+  bottom: 10px;
+  color: rgba(255,255,255,.2);
+  font-size: 100px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+@media (max-width: 600px) {
+  .aqua-detail-hero {
+    height: 310px;
+  }
+
+  .aqua-detail-hero-content {
+    left: 6%;
+    width: 78%;
+  }
+
+  .aqua-detail-brand {
+    font-size: 10px;
+  }
+
+  .aqua-detail-hero h1 {
+    font-size: clamp(38px, 10vw, 55px);
+    letter-spacing: -1.5px;
+  }
+
+  .aqua-detail-hero-number {
+    font-size: 65px;
+  }
+}
+
+/* AQUA SERVICES — HERO MÁS AMPLIO Y FOTOGRAFÍAS CLARAS */
+
+.aqua-detail-hero {
+  height: 510px;
+  min-height: 510px;
+  background: #101719;
+}
+
+.aqua-detail-hero > img {
+  opacity: 1;
+  filter: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Elimina el sombreado que oscurece toda la fotografía */
+.aqua-detail-overlay {
+  background: transparent !important;
+}
+
+/* Texto legible sin oscurecer la imagen */
+.aqua-detail-hero-content {
+  width: 48%;
+}
+
+.aqua-detail-hero h1 {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+.aqua-detail-hero-content > p {
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 600px) {
+  .aqua-detail-hero {
+    height: 390px;
+    min-height: 390px;
+  }
+
+  .aqua-detail-hero-content {
+    width: 85%;
+  }
+}

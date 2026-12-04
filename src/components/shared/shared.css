@@ -1,0 +1,594 @@
+
+/* ==========================================
+   UNIVERSAL NAVBAR
+========================================== */
+
+.universal-navbar {
+  position: relative;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 24px 7%;
+}
+
+.universal-navbar-brand {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+}
+
+.universal-navbar-brand span {
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.universal-navbar-brand small {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.universal-navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.universal-navbar-links a,
+.universal-navbar-mobile a {
+  color: inherit;
+  text-decoration: none;
+  font-size: 14px;
+  transition: opacity 0.2s ease;
+}
+
+.universal-navbar-links a:hover,
+.universal-navbar-mobile a:hover {
+  opacity: 0.65;
+}
+
+.universal-navbar-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 19px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 13px;
+  transition: all 0.25s ease;
+}
+
+.universal-navbar-cta:hover {
+  opacity: 0.75;
+}
+
+.universal-navbar-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.universal-navbar-mobile {
+  display: none;
+}
+
+/* ==========================================
+   UNIVERSAL FOOTER
+========================================== */
+
+.universal-footer {
+  width: 100%;
+  padding: 65px 7% 25px;
+  background: #101820;
+  color: #ffffff;
+}
+
+.universal-footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.3fr auto;
+  gap: 35px;
+  align-items: start;
+  padding-bottom: 45px;
+}
+
+.universal-footer-intro {
+  max-width: 280px;
+}
+
+.universal-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.universal-footer-brand strong {
+  font-size: 21px;
+}
+
+.universal-footer-brand span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  opacity: 0.65;
+}
+
+.universal-footer-intro p {
+  margin-top: 18px;
+  color: #aeb8c2;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.universal-footer-nav,
+.universal-footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.universal-footer-nav a,
+.universal-footer-contact a,
+.universal-footer-contact span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #c5cdd5;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.universal-footer-nav a:hover,
+.universal-footer-contact a:hover {
+  color: #ffffff;
+}
+
+.universal-footer-socials {
+  display: flex;
+  gap: 12px;
+}
+
+.universal-footer-socials a {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.universal-footer-socials a:hover {
+  background: #ffffff;
+  color: #101820;
+}
+
+.universal-footer-bottom {
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  color: #8996a3;
+  font-size: 11px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+  .universal-footer-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .universal-navbar {
+    padding: 20px 6%;
+  }
+
+.universal-navbar-links,
+  .universal-navbar-cta {
+    display: none;
+  }
+
+.universal-navbar-toggle {
+    display: block;
+  }
+
+.universal-navbar-mobile {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    padding: 25px 6%;
+    background: inherit;
+    color: inherit;
+  }
+
+.universal-footer {
+    padding: 45px 6% 20px;
+  }
+
+.universal-footer-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+/* ==========================================
+   UNIVERSAL BUTTON
+========================================== */
+
+.universal-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.universal-button-primary {
+  background: #173f66;
+  color: #ffffff;
+}
+
+.universal-button-primary:hover {
+  background: #356b98;
+}
+
+.universal-button-secondary {
+  background: #eaf2f8;
+  color: #173653;
+}
+
+.universal-button-secondary:hover {
+  background: #dceaf5;
+}
+
+.universal-button-outline {
+  background: transparent;
+  border-color: currentColor;
+  color: inherit;
+}
+
+.universal-button-outline:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+
+/* ==========================================
+   UNIVERSAL CARD
+========================================== */
+
+.universal-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e1e7ed;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.universal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.09);
+}
+
+.universal-card-inner {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.universal-card-image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.universal-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.universal-card:hover .universal-card-image img {
+  transform: scale(1.05);
+}
+
+.universal-card-content {
+  padding: 25px;
+}
+
+.universal-card-category {
+  display: block;
+  margin-bottom: 12px;
+  color: #477da8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.universal-card-content h3 {
+  margin-bottom: 12px;
+  color: #173653;
+  font-size: 21px;
+}
+
+.universal-card-content p {
+  color: #60778c;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.universal-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+  color: #356b98;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* ==========================================
+   UNIVERSAL SECTION
+========================================== */
+
+.universal-section {
+  padding: 90px 7%;
+}
+
+.universal-section-heading {
+  max-width: 700px;
+  margin-bottom: 45px;
+}
+
+.universal-section-heading.is-centered {
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+.universal-section-eyebrow {
+  display: block;
+  margin-bottom: 15px;
+  color: #477da8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.universal-section-heading h2 {
+  margin-bottom: 15px;
+  color: #173653;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.15;
+}
+
+.universal-section-heading > p {
+  color: #60778c;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.universal-section-content {
+  width: 100%;
+}
+
+
+/* ==========================================
+   UNIVERSAL HERO
+========================================== */
+
+.universal-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 650px;
+  padding: 100px 7%;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #ffffff;
+}
+
+.universal-hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 680px;
+}
+
+.universal-hero-center {
+  justify-content: center;
+  text-align: center;
+}
+
+.universal-hero-center .universal-hero-content {
+  margin: 0 auto;
+}
+
+.universal-hero-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.universal-hero-content h1 {
+  margin-bottom: 22px;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.05;
+}
+
+.universal-hero-content h1 span {
+  color: #a9c9e3;
+}
+
+.universal-hero-content > p {
+  max-width: 560px;
+  margin-bottom: 30px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.universal-hero-center .universal-hero-content > p {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.universal-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.universal-hero-center .universal-hero-actions {
+  justify-content: center;
+}
+
+
+/* ==========================================
+   UNIVERSAL MODAL
+========================================== */
+
+.universal-modal-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 21px;
+  border: none;
+  border-radius: 4px;
+  background: #173f66;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.universal-modal-trigger:hover {
+  background: #356b98;
+}
+
+.universal-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(8, 20, 35, 0.78);
+  backdrop-filter: blur(5px);
+}
+
+.universal-modal {
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 40px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #173653;
+  animation: universal-modal-enter 0.25s ease;
+}
+
+.universal-modal-close {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 50%;
+  background: #eaf2f8;
+  color: #173653;
+  cursor: pointer;
+}
+
+.universal-modal-header {
+  margin-bottom: 25px;
+}
+
+.universal-modal-header h2 {
+  margin-bottom: 10px;
+  font-size: 25px;
+}
+
+.universal-modal-header p {
+  color: #60778c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.universal-modal-content {
+  width: 100%;
+}
+
+@keyframes universal-modal-enter {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ==========================================
+   SHARED RESPONSIVE ADJUSTMENTS
+========================================== */
+
+@media (max-width: 700px) {
+  .universal-section {
+    padding: 65px 6%;
+  }
+
+  .universal-hero {
+    min-height: 580px;
+    padding: 85px 6%;
+  }
+
+  .universal-hero-content h1 {
+    font-size: 43px;
+  }
+
+  .universal-modal {
+    padding: 35px 23px;
+  }
+
+  .universal-card-content {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,1725 @@
+
+/* =========================================
+   AQUA CAR WASH — MEDIUM
+   White / Navy / Cyan
+========================================= */
+
+.car-wash-medium {
+  --medium-navy: #10283d;
+  --medium-blue: #183e59;
+  --medium-cyan: #42b9d1;
+  --medium-white: #ffffff;
+  --medium-bg: #f5f8fa;
+  --medium-text: #263746;
+  --medium-muted: #71808c;
+
+  background: var(--medium-white);
+  color: var(--medium-text);
+  font-family: var(--font-body), sans-serif;
+  overflow: hidden;
+}
+
+/* TYPOGRAPHY */
+
+.car-wash-medium,
+.car-wash-medium *,
+.car-wash-medium *::before,
+.car-wash-medium *::after {
+  font-family: var(--font-body), sans-serif !important;
+}
+
+.car-wash-medium h1,
+.car-wash-medium h2,
+.car-wash-medium h3,
+.car-wash-medium .universal-hero h1 {
+  font-family: var(--font-heading), sans-serif !important;
+}
+
+/* NAVBAR */
+
+.car-wash-medium .universal-navbar {
+  background: #ffffff;
+  color: var(--medium-navy);
+  border-bottom: 1px solid #e9eef1;
+}
+
+/* =========================================
+   TYPOGRAPHY — AQUA CAR CARE STUDIO
+========================================= */
+
+/* Tipografía general */
+.car-wash-medium,
+.car-wash-medium *,
+.car-wash-medium *::before,
+.car-wash-medium *::after {
+  font-family: var(--font-body), sans-serif !important;
+}
+
+/* Encabezados generales */
+.car-wash-medium h1,
+.car-wash-medium h2,
+.car-wash-medium h3 {
+  font-family: var(--font-heading), sans-serif !important;
+}
+
+/* Tipografía publicitaria */
+.car-wash-medium .medium-display {
+  font-family: var(--font-display), sans-serif !important;
+  font-style: italic;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -1.5px;
+}
+
+/* Textos secundarios */
+.car-wash-medium p,
+.car-wash-medium span,
+.car-wash-medium a,
+.car-wash-medium button {
+  font-family: var(--font-body), sans-serif;
+}
+
+/* =========================================
+   HERO — AQUA
+   La composición visual se construirá
+   en el componente MediumHero.
+========================================= */
+
+.car-wash-medium .medium-hero {
+  position: relative;
+  width: 100%;
+  min-height: 760px;
+  overflow: hidden;
+  background: #03121f;
+}
+
+/* INTRO */
+
+.medium-intro {
+  padding: 110px 8%;
+  text-align: center;
+  background: #ffffff;
+}
+
+.medium-intro > span,
+.medium-section-heading > div > span,
+.medium-about-content > span,
+.medium-gallery > div > span,
+.medium-contact > span {
+  display: block;
+  color: #249db8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 20px;
+}
+
+.medium-intro h2 {
+  color: var(--medium-navy);
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.12;
+  font-weight: 600;
+  letter-spacing: -2px;
+  margin: 0;
+}
+
+.medium-intro h2 span {
+  color: #36a9c2;
+}
+
+.medium-intro p {
+  max-width: 590px;
+  margin: 25px auto 0;
+  color: var(--medium-muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* SERVICES */
+
+.medium-services {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  padding: 90px 4% 340px;
+  background: #f7fafc;
+}
+
+.medium-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+
+.medium-section-heading h2 {
+  color: var(--medium-navy);
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  margin: 0;
+}
+
+.medium-section-heading > p {
+  max-width: 390px;
+  color: var(--medium-muted);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.medium-services-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 15px;
+  max-width: 1550px;
+  margin: 0 auto;
+}
+
+.medium-service-card {
+  background: #ffffff;
+  border: 1px solid #e8eef1;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.medium-service-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(16, 40, 61, 0.09);
+}
+
+.medium-service-image {
+  position: relative;
+  height: 255px;
+  overflow: hidden;
+}
+
+.medium-service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.medium-service-card:hover .medium-service-image img {
+  transform: scale(1.05);
+}
+
+.medium-service-image > span {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: #ffffff;
+  color: var(--medium-navy);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 9px 12px;
+}
+
+.medium-service-content {
+  padding: 30px 26px 32px;
+}
+
+.medium-service-content > span {
+  color: #249db8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.medium-service-content h3 {
+  color: var(--medium-navy);
+  font-size: 23px;
+  margin: 13px 0;
+}
+
+.medium-service-content p {
+  color: var(--medium-muted);
+  font-size: 13px;
+  line-height: 1.8;
+  min-height: 70px;
+}
+
+.medium-service-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--medium-navy);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.medium-service-content a span {
+  color: #249db8;
+  font-size: 18px;
+}
+
+/* ABOUT */
+
+.medium-about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 85px;
+  padding: 120px 9%;
+  background: #ffffff;
+}
+
+.medium-about-image {
+  height: 570px;
+  overflow: hidden;
+}
+
+.medium-about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.medium-about-content h2 {
+  color: var(--medium-navy);
+  font-size: clamp(36px, 4vw, 50px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  margin: 0 0 25px;
+}
+
+.medium-about-content h2 em {
+  color: #36a9c2;
+  font-style: normal;
+}
+
+.medium-about-content > p {
+  color: var(--medium-muted);
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.medium-about-benefits {
+  display: grid;
+  gap: 17px;
+}
+
+.medium-about-benefits div {
+  color: var(--medium-text);
+  font-size: 14px;
+}
+
+.medium-about-benefits div::first-letter {
+  color: #249db8;
+}
+
+.medium-about-stat {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border-top: 1px solid #e8eef1;
+  margin-top: 35px;
+  padding-top: 25px;
+}
+
+.medium-about-stat strong {
+  color: #249db8;
+  font-size: 43px;
+  font-weight: 600;
+}
+
+.medium-about-stat span {
+  color: var(--medium-muted);
+  font-size: 13px;
+}
+
+/* GALLERY */
+
+.medium-gallery {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 65px;
+  padding: 100px 9%;
+  background: #f5f8fa;
+}
+
+.medium-gallery h2 {
+  color: var(--medium-navy);
+  font-size: clamp(32px, 4vw, 45px);
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.medium-gallery img {
+  width: 100%;
+  height: 370px;
+  object-fit: cover;
+}
+
+/* CONTACT */
+
+.medium-contact {
+  padding: 110px 8%;
+  text-align: center;
+  background: var(--medium-navy);
+}
+
+.medium-contact > span {
+  color: #66c8dd;
+}
+
+.medium-contact h2 {
+  color: #ffffff;
+  font-size: clamp(35px, 5vw, 55px);
+  line-height: 1.15;
+  margin: 0;
+  letter-spacing: -1.5px;
+}
+
+.medium-contact p {
+  color: #c0d0dc;
+  max-width: 550px;
+  margin: 25px auto 0;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* FOOTER */
+
+.car-wash-medium .universal-footer {
+  background: #ffffff;
+  color: var(--medium-navy);
+  border-top: 1px solid #e8eef1;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .medium-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .medium-about {
+    gap: 40px;
+    padding: 85px 6%;
+  }
+
+  .medium-about-image {
+    height: 460px;
+  }
+
+  .medium-gallery {
+    gap: 35px;
+    padding: 80px 6%;
+  }
+}
+
+@media (max-width: 650px) {
+  .medium-intro {
+    padding: 75px 7%;
+  }
+
+  .medium-services {
+    padding: 75px 6%;
+  }
+
+  .medium-section-heading {
+    display: block;
+  }
+
+  .medium-section-heading > p {
+    margin-top: 20px;
+  }
+
+  .medium-services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medium-service-image {
+    height: 240px;
+  }
+
+  .medium-about {
+    grid-template-columns: 1fr;
+    padding: 75px 7%;
+  }
+
+  .medium-about-image {
+    height: 350px;
+  }
+
+  .medium-gallery {
+    grid-template-columns: 1fr;
+    padding: 75px 7%;
+  }
+
+  .medium-gallery img {
+    height: 260px;
+  }
+
+  .medium-contact {
+    padding: 80px 7%;
+  }
+}
+
+/* =========================================
+   AQUA HERO — CREATIVE AUTOMOTIVE POSTER
+========================================= */
+
+.medium-hero {
+  position: relative;
+  min-height: 760px;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background: #03121f;
+  isolation: isolate;
+}
+
+.medium-hero-background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.medium-hero-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.medium-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 13, 23, 0.16) 0%,
+    rgba(2, 13, 23, 0) 45%,
+    rgba(2, 13, 23, 0.12) 100%
+  );
+  pointer-events: none;
+}
+
+.medium-hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 48px 24px 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.medium-hero-eyebrow {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin-bottom: 15px;
+}
+
+.medium-hero-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  color: #ffffff;
+  font-family: var(--font-display), sans-serif !important;
+  font-size: clamp(58px, 7.2vw, 108px);
+  font-weight: 900;
+  font-style: italic;
+  line-height: 0.86;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+}
+
+.medium-hero-title span {
+  font-family: var(--font-display), sans-serif !important;
+}
+
+.medium-hero-highlight {
+  color: #00d8f2;
+  margin-top: 8px;
+}
+
+.medium-hero-description {
+  margin: 24px 0 0;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 5px;
+}
+
+.medium-hero-description span {
+  color: #00d8f2;
+  margin: 0 9px;
+}
+
+.medium-hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 430px;
+}
+
+.medium-hero-button {
+  min-width: 190px;
+  padding: 16px 26px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.medium-hero-button-primary {
+  background: #00d8f2;
+  color: #03121f;
+  border: 1px solid #00d8f2;
+}
+
+.medium-hero-button-primary:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+}
+
+.medium-hero-button-secondary {
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  background: rgba(3, 18, 31, 0.3);
+}
+
+.medium-hero-button-secondary:hover {
+  background: #ffffff;
+  color: #03121f;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .medium-hero {
+    min-height: 680px;
+  }
+
+  .medium-hero-content {
+    padding-top: 55px;
+  }
+
+  .medium-hero-actions {
+    margin-top: 380px;
+  }
+}
+
+@media (max-width: 650px) {
+  .medium-hero {
+    min-height: 650px;
+  }
+
+  .medium-hero-background img {
+    object-position: 53% center;
+  }
+
+  .medium-hero-content {
+    padding: 45px 16px 0;
+  }
+
+  .medium-hero-eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .medium-hero-title {
+    font-size: clamp(48px, 12vw, 70px);
+    letter-spacing: -1px;
+  }
+
+  .medium-hero-description {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 18px;
+  }
+
+  .medium-hero-description span {
+    margin: 0 4px;
+  }
+
+  .medium-hero-actions {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    margin-top: 330px;
+  }
+
+  .medium-hero-button {
+    width: 220px;
+    padding: 14px 20px;
+  }
+}
+
+/* =========================================
+   HERO — REFINEMENT
+========================================= */
+
+.medium-hero {
+  min-height: 650px;
+  height: 650px;
+}
+
+/* CONTENIDO */
+
+.medium-hero-content {
+  padding-top: 35px;
+}
+
+/* TITULAR */
+
+.medium-hero-title {
+  font-size: clamp(58px, 6.5vw, 94px);
+  line-height: 0.9;
+  letter-spacing: -2.5px;
+}
+
+/* TEXTO DESCRIPTIVO */
+
+.medium-hero-description {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+  padding: 11px 22px;
+  color: #ffffff;
+  background: rgba(2, 15, 27, 0.78);
+  border: 1px solid rgba(0, 216, 242, 0.65);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.medium-hero-description span {
+  color: #00d8f2;
+  margin: 0 2px;
+}
+
+/* BOTONES */
+
+.medium-hero-actions {
+  position: absolute;
+  top: 555px;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  width: max-content;
+}
+
+.medium-hero-button {
+  min-width: 205px;
+  min-height: 52px;
+  padding: 15px 25px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  border-radius: 3px;
+}
+
+.medium-hero-button-primary {
+  background: #00d8f2;
+  color: #03121f;
+  border: 1px solid #00d8f2;
+}
+
+.medium-hero-button-secondary {
+  background: rgba(2, 15, 27, 0.72);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+  .medium-hero {
+    min-height: 620px;
+    height: 620px;
+  }
+
+  .medium-hero-actions {
+    top: 530px;
+  }
+}
+
+/* MÓVILES */
+
+@media (max-width: 650px) {
+  .medium-hero {
+    min-height: 590px;
+    height: 590px;
+  }
+
+  .medium-hero-content {
+    padding: 35px 12px 0;
+  }
+
+  .medium-hero-title {
+    font-size: clamp(43px, 10vw, 65px);
+  }
+
+  .medium-hero-description {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    padding: 9px 12px;
+    gap: 5px;
+  }
+
+  .medium-hero-actions {
+    top: auto;
+    bottom: 24px;
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .medium-hero-button {
+    width: 220px;
+    min-height: 46px;
+  }
+}
+
+/* =========================================
+   SERVICES — AQUA POSTER STYLE
+========================================= */
+
+/* =========================================
+   SERVICES — AQUA POSTER STYLE
+========================================= */
+
+.medium-services {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  padding: 90px 4% 340px;
+  background: #f7fafc;
+}
+
+/* DECORATIVE CYAN ELEMENT */
+
+.medium-services::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 90px;
+  right: 5%;
+  width: 100px;
+  height: 680px;
+  background: linear-gradient(
+    180deg,
+    #00d8f2,
+    rgba(0, 174, 220, 0.08)
+  );
+  transform: skewX(-27deg);
+  opacity: 0.75;
+}
+
+/* SECTION HEADING */
+
+.medium-services-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+  max-width: 1450px;
+  margin: 0 auto 48px;
+  position: relative;
+  z-index: 2;
+}
+
+.medium-services-heading > div > span {
+  display: block;
+  color: #159fbd;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  margin-bottom: 14px;
+}
+
+.medium-services-heading h2 {
+  color: #10283d;
+  font-family: var(--font-heading), sans-serif !important;
+  font-size: clamp(34px, 4.3vw, 66px);
+  font-style: italic;
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -2px;
+  margin: 0;
+}
+
+.medium-services-heading h2 strong {
+  display: inline-block;
+  color: #ffffff;
+  background: #00bfdc;
+  padding: 5px 18px 8px;
+  margin-top: 5px;
+}
+
+.medium-services-heading > p {
+  max-width: 380px;
+  padding-left: 25px;
+  border-left: 2px solid #00c6e5;
+  color: #435463;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* SERVICE CARDS */
+
+.medium-services-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 15px;
+  max-width: 1550px;
+  margin: 0 auto;
+}
+
+.medium-service-card {
+  position: relative;
+  display: block;
+  height: 350px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #ffffff;
+  background: #061c2b;
+  border: 2px solid #00c9e8;
+  border-radius: 17px;
+  transform: skewX(-5deg);
+  box-shadow: 0 12px 30px rgba(0, 30, 50, 0.15);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.medium-service-card:hover {
+  transform: skewX(-5deg) translateY(-10px);
+  box-shadow: 0 18px 38px rgba(0, 190, 225, 0.22);
+}
+
+.medium-service-card-image {
+  position: absolute;
+  inset: 0;
+}
+
+.medium-service-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.78;
+  transition: transform 0.5s ease;
+}
+
+.medium-service-card:hover
+.medium-service-card-image img {
+  transform: scale(1.08);
+}
+
+.medium-service-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 13, 24, 0.12) 0%,
+    rgba(2, 13, 24, 0.12) 35%,
+    rgba(2, 13, 24, 0.96) 100%
+  );
+}
+
+.medium-service-card-content {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px 19px;
+}
+
+.medium-service-number {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #5beaff;
+}
+
+.medium-service-card-content h3 {
+  color: #ffffff;
+  font-family: var(--font-heading), sans-serif !important;
+  font-size: clamp(23px, 2.1vw, 34px);
+  font-style: italic;
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -1px;
+  margin: auto 0 12px;
+  text-transform: uppercase;
+}
+
+.medium-service-card-content h3 strong {
+  display: table;
+  color: #041c2b;
+  background: #00d1ed;
+  padding: 5px 9px;
+  margin-top: 5px;
+}
+
+.medium-service-card-content p {
+  color: #f0f7fa;
+  font-size: 12px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* DECORATIVE CAR */
+.medium-services-car {
+  position: absolute;
+  z-index: 20;
+  left: 50%;
+  bottom: 100px;
+  width: min(1100px, 95%);
+  height: 390px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.medium-services-car img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .medium-services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .medium-service-card {
+    height: 330px;
+  }
+
+  .medium-services-car {
+    width: 90%;
+  }
+}
+
+@media (max-width: 700px) {
+  .medium-services {
+    padding:  90px 4% 340px;
+  }
+
+  .medium-services-heading {
+    display: block;
+  }
+
+  .medium-services-heading > p {
+    margin-top: 25px;
+  }
+
+  .medium-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .medium-service-card {
+    height: 290px;
+  }
+
+  .medium-service-card-content {
+    padding: 18px 14px;
+  }
+
+  .medium-service-card-content h3 {
+    font-size: 24px;
+  }
+
+  .medium-services-car {
+    width: 110%;
+    height: 190px;
+  }
+}
+
+@media (max-width: 420px) {
+  .medium-services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medium-service-card {
+    height: 340px;
+  }
+}
+.medium-services-grid {
+  position: relative;
+  z-index: 2;
+}
+
+.medium-services-car {
+  position: absolute;
+  z-index: 20;
+  left: 50%;
+  bottom: 100px;
+  width: min(1100px, 95%);
+  height: 390px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+/* =========================================
+   AQUA FOOTER — PREMIUM CAR CARE
+========================================= */
+
+.medium-footer {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 245px;
+  padding: 45px 6%;
+  background: #031b2a;
+  color: #ffffff;
+  border-top: 2px solid #00d8f2;
+}
+
+.medium-footer-content {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.1fr 1.45fr 1.1fr 0.8fr;
+  align-items: center;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+/* BRAND */
+
+.medium-footer-brand {
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.medium-footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.medium-footer-slash {
+  color: #00d8f2;
+  font-size: 82px;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 0.8;
+}
+
+.medium-footer-logo div {
+  display: flex;
+  flex-direction: column;
+}
+
+.medium-footer-logo strong {
+  color: #ffffff;
+  font-size: 53px;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 0.9;
+  letter-spacing: -3px;
+}
+
+.medium-footer-logo small {
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-top: 8px;
+}
+
+/* FOOTER COLUMNS */
+
+.medium-footer-column {
+  min-height: 100px;
+  padding: 0 38px;
+  border-right: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.medium-footer-column h3 {
+  position: relative;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 0 0 20px;
+}
+
+.medium-footer-column h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -9px;
+  width: 40px;
+  height: 2px;
+  background: #00d8f2;
+}
+
+/* CONTACT DETAILS */
+
+.medium-footer-column > a,
+.medium-footer-column > p {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.medium-footer-column > a span,
+.medium-footer-column > p span {
+  color: #00d8f2;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.medium-footer-column > a:hover {
+  color: #00d8f2;
+}
+
+/* HOURS */
+
+.medium-footer-hours {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.medium-footer-hours > span {
+  color: #ffffff;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.medium-footer-hours p {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* SOCIAL */
+
+.medium-footer-social {
+  border-right: none;
+}
+
+.medium-footer-social-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.medium-footer-social-links a {
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.medium-footer-social-links a:hover {
+  color: #00d8f2;
+}
+
+/* CYAN DECORATIVE ELEMENTS */
+
+.medium-footer-accent {
+  position: absolute;
+  z-index: 1;
+  width: 45px;
+  height: 180px;
+  background: #00c8e8;
+  transform: skewX(-30deg);
+  pointer-events: none;
+}
+
+.medium-footer-accent-left {
+  top: -75px;
+  left: 0;
+}
+
+.medium-footer-accent-right {
+  right: -15px;
+  bottom: -100px;
+  height: 200px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .medium-footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 20px;
+  }
+
+  .medium-footer-brand {
+    border-right: none;
+  }
+
+  .medium-footer-column {
+    padding: 0 20px;
+  }
+
+  .medium-footer-column:nth-child(2) {
+    border-right: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .medium-footer {
+    padding: 55px 8%;
+  }
+
+  .medium-footer-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .medium-footer-brand,
+  .medium-footer-column {
+    min-height: auto;
+    padding: 0 0 25px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  }
+
+  .medium-footer-logo strong {
+    font-size: 46px;
+  }
+
+  .medium-footer-column h3 {
+    font-size: 16px;
+  }
+
+  .medium-footer-social {
+    border-bottom: none;
+  }
+}
+/* =========================================
+   AQUA — CONTACT BANNER
+========================================= */
+
+.car-wash-medium .medium-contact {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  min-height: 390px;
+
+  padding: 65px 7%;
+  overflow: hidden;
+
+  background: #10283d;
+  border-bottom: 2px solid #42b9d1;
+}
+
+/* TEXT CONTENT */
+
+.car-wash-medium .medium-contact-content {
+  position: relative;
+  z-index: 3;
+
+  width: 55%;
+  max-width: 680px;
+}
+
+.car-wash-medium .medium-contact-eyebrow {
+  display: block;
+
+  margin-bottom: 24px;
+
+  color: #42b9d1;
+
+  font-family: var(--font-body), sans-serif !important;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.car-wash-medium .medium-contact h2 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: var(--font-display), sans-serif !important;
+  font-size: clamp(42px, 5.2vw, 76px);
+  font-style: italic;
+  font-weight: 900;
+  line-height: 0.98;
+  letter-spacing: -1.5px;
+  text-transform: uppercase;
+}
+
+.car-wash-medium .medium-contact h2 strong {
+  display: inline-block;
+
+  color: #42b9d1;
+
+  font-family: var(--font-display), sans-serif !important;
+  font-weight: 900;
+}
+
+.car-wash-medium .medium-contact-content p {
+  max-width: 490px;
+
+  margin-top: 25px;
+
+  color: #d5e2eb;
+
+  font-family: var(--font-body), sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* DECORATIVE CAR IMAGE */
+
+.car-wash-medium .medium-contact-image {
+  position: absolute;
+  z-index: 2;
+
+  right: 2%;
+  bottom: -35px;
+
+  width: 53%;
+  height: 115%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  pointer-events: none;
+}
+
+.car-wash-medium .medium-contact-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  object-position: center bottom;
+
+  filter: drop-shadow(0 18px 25px rgba(0, 0, 0, 0.3));
+}
+
+/* CYAN DECORATIVE DETAIL */
+
+.car-wash-medium .medium-contact::before {
+  content: "";
+
+  position: absolute;
+  z-index: 1;
+
+  top: 0;
+  left: 0;
+
+  width: 75px;
+  height: 100%;
+
+  background: linear-gradient(
+    135deg,
+    #42b9d1 0%,
+    #42b9d1 35%,
+    transparent 35%
+  );
+
+  opacity: 0.9;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .car-wash-medium .medium-contact {
+    min-height: 540px;
+    padding: 65px 6% 220px;
+  }
+
+  .car-wash-medium .medium-contact-content {
+    width: 100%;
+    max-width: 600px;
+  }
+
+  .car-wash-medium .medium-contact-image {
+    right: -5%;
+    bottom: -35px;
+
+    width: 75%;
+    height: 55%;
+  }
+
+  .car-wash-medium .medium-contact h2 {
+    font-size: clamp(40px, 8vw, 62px);
+  }
+}
+
+@media (max-width: 600px) {
+  .car-wash-medium .medium-contact {
+    min-height: 560px;
+    padding: 55px 7% 220px;
+  }
+
+  .car-wash-medium .medium-contact-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .car-wash-medium .medium-contact h2 {
+    font-size: clamp(36px, 10vw, 49px);
+    line-height: 1;
+  }
+
+  .car-wash-medium .medium-contact-content p {
+    font-size: 13px;
+  }
+
+  .car-wash-medium .medium-contact-image {
+    right: -10%;
+    bottom: -20px;
+
+    width: 100%;
+    height: 43%;
+  }
+}
+/* =========================================
+   AQUA CAR WASH — COMPACT DESIGN
+========================================= */
+
+/* HERO */
+.car-wash-medium .medium-hero {
+  min-height: 540px;
+  height: 540px;
+}
+
+.car-wash-medium .medium-hero-title {
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 0.95;
+}
+
+.car-wash-medium .medium-hero-description {
+  font-size: 13px;
+}
+
+.car-wash-medium .medium-hero-actions {
+  gap: 12px;
+}
+
+.car-wash-medium .medium-hero-button {
+  padding: 12px 22px;
+  font-size: 13px;
+}
+
+/* INTRO */
+.car-wash-medium .medium-intro {
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.car-wash-medium .medium-intro h2 {
+  font-size: clamp(28px, 3.5vw, 42px);
+}
+
+/* SERVICES */
+.car-wash-medium .medium-services {
+  padding-top: 65px;
+  padding-bottom: 280px;
+}
+
+.car-wash-medium .medium-services-heading h2 {
+  font-size: clamp(30px, 3.5vw, 44px);
+  line-height: 1;
+}
+
+.car-wash-medium .medium-services-heading p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.car-wash-medium .medium-services-grid {
+  gap: 18px;
+}
+
+.car-wash-medium .medium-service-card-content {
+  padding: 18px;
+}
+
+.car-wash-medium .medium-service-card h3 {
+  font-size: 25px;
+  line-height: 1;
+}
+
+.car-wash-medium .medium-service-card p {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* GALLERY */
+.car-wash-medium .medium-gallery {
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.car-wash-medium .medium-gallery h2 {
+  font-size: clamp(30px, 3.5vw, 44px);
+}
+
+/* CONTACT */
+.car-wash-medium .medium-contact {
+  min-height: 330px;
+  padding: 45px 6%;
+}
+
+.car-wash-medium .medium-contact h2 {
+  font-size: clamp(38px, 4.5vw, 62px);
+}
+
+.car-wash-medium .medium-contact-content p {
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+/* FOOTER */
+.car-wash-medium .medium-footer {
+  padding-top: 45px;
+  padding-bottom: 45px;
+}
+
+.car-wash-medium .medium-footer-content {
+  gap: 28px;
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 768px) {
+  .car-wash-medium .medium-hero {
+    min-height: 500px;
+    height: 500px;
+  }
+
+  .car-wash-medium .medium-services {
+    padding-top: 50px;
+    padding-bottom: 230px;
+  }
+
+  .car-wash-medium .medium-contact {
+    min-height: 480px;
+  }
+}
+/* REDUCIR AUTOMÓVIL DECORATIVO DE SERVICIOS */
+
+.car-wash-medium .medium-services-car {
+  width: min(780px, 75%);
+  height: 280px;
+
+  bottom: 100px;
+
+  left: 50%;
+  transform: translateX(-50%);
+
+  z-index: 20;
+}
+
+.car-wash-medium .medium-services-car img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+@media (max-width: 768px) {
+  .car-wash-medium .medium-services-car {
+    width: 95%;
+    height: 190px;
+    bottom: 65px;
+  }
+}
+.service-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 10px;
+  padding-bottom: 4px;
+
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  font-style: italic;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(0, 207, 235, 0.7);
+
+  transition: color 0.3s ease, gap 0.3s ease;
+}
+
+.service-card-link:hover {
+  color: #42d9f2;
+  gap: 13px;
+}
+
+.service-card-link span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.service-card-link:hover span {
+  transform: translateX(3px);
+}
+.medium-service-card-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  margin-top: 10px;
+  padding-bottom: 4px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  font-style: italic;
+  border-bottom: 1px solid rgba(0, 207, 235, 0.7);
+  transition: color 0.3s ease, gap 0.3s ease;
+}
+
+.medium-service-card:hover .medium-service-card-action {
+  color: #42d9f2;
+  gap: 13px;
+}
